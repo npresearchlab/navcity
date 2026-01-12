@@ -122,4 +122,7 @@ Temporary Items
 
 # ==================================
 # Custom Ignores (Add your own here)
-# ==================================.DS_Store
+# ==================================
+**/.DS_Store
+_archive
+**/_archive
