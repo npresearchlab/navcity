@@ -24,7 +24,7 @@ This toolkit has been validated and utilized in the following peer-reviewed publ
 
 1. **Bassil, Y., Kanukolanu, A., Funderburg, E., Brown, T., & Borich, M. R.** (2026). Formation of allocentric representations after exposure to a novel, naturalistic, city-like, virtual reality environment. *Neuropsychologia*, *220*, 109290. https://doi.org/10.1016/j.neuropsychologia.2025.109290
 
-2. **Bassil, Y., Kanukolanu, A., Funderburg, E., Cui, E., Brown, T., & Borich, M. R.** (2025). Distinct aging-related profiles of allocentric knowledge recall following navigation in an immersive, naturalistic, city-like environment. *PsyArXiv*. https://osf.io/qmwyk
+2. **Bassil, Y., Kanukolanu, A., Funderburg, E., Cui, E. Z., Brown, T. I., & Borich, M. R.** (2026). Distinct aging-related profiles of allocentric knowledge recall following navigation in an immersive, naturalistic, city-like environment. *Frontiers in Aging Neuroscience*, *18*, 1746016. https://doi.org/10.3389/fnagi.2026.1746016
 
 ### Citing This Toolkit
 
@@ -33,7 +33,7 @@ If you use the NavCity Toolkit in your research, please cite the primary paper:
 ```bibtex
 @article{bassil2026formation,
   title={Formation of allocentric representations after exposure to a novel, naturalistic, city-like, virtual reality environment},
-  author={Bassil, Yasmine and Kanukolanu, Anisha and Funderburg, Elizabeth and Brown, Trisha and Borich, Michael R},
+  author={Bassil, Yasmine and Kanukolanu, Anisha and Funderburg, Emma and Brown, Thackery and Borich, Michael R},
   journal={Neuropsychologia},
   volume={220},
   pages={109290},
@@ -67,7 +67,7 @@ Each Unity project operates independently and should be opened separately in Uni
 *These requirements apply to both Unity projects (Familiarization Trial and NavCity).*
 
 ### Confirmed Requirements
-- **Unity Version**: [To be added]
+- **Unity Version**: 2020.3.16f1 (both projects)
 - **VR Headset**: [To be added]
 - **Operating System**: [To be added]
 - **Additional Dependencies**: [To be added]
@@ -94,8 +94,8 @@ Each Unity project operates independently and should be opened separately in Uni
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/npresearchlab/NavCity_Toolkit.git
-   cd NavCity_Toolkit
+   git clone https://github.com/npresearchlab/navcity.git
+   cd navcity
    ```
 
 2. **Open a Unity project**
@@ -104,12 +104,12 @@ Each Unity project operates independently and should be opened separately in Uni
    
    - **For the Familiarization Trial:**
      - Launch Unity Hub
-     - Click "Add" and select the `NavCity_Toolkit/Familiarization Trial/` folder
+     - Click "Add" and select the `navcity/Familiarization Trial/` folder
      - Open with the appropriate Unity version
    
    - **For the main NavCity task:**
      - Launch Unity Hub
-     - Click "Add" and select the `NavCity_Toolkit/NavCity/` folder
+     - Click "Add" and select the `navcity/NPRL_SpatialNavTask_VR/` folder
      - Open with the appropriate Unity version
 
 3. **Set up VR**
@@ -128,12 +128,12 @@ Each Unity project operates independently and should be opened separately in Uni
 4. Press Play in the Unity Editor to run
 
 **For NavCity (Main Task):**
-1. Open the `NavCity` Unity project (see Installation above)
+1. Open the `NPRL_SpatialNavTask_VR` Unity project (see Installation above)
 2. Navigate to the main scene file in the Project window
 3. Review the scene hierarchy and key GameObjects
 4. Connect your VR headset
 5. Edit your participant ID in the right-hand panel
-5. Press Play in the Unity Editor to run
+6. Press Play in the Unity Editor to run
 
 > **Note**: These are separate Unity projects and must be opened independently. You cannot run both simultaneously in the same Unity instance.
 
@@ -142,14 +142,14 @@ Each Unity project operates independently and should be opened separately in Uni
 This repository contains **two separate Unity projects**, each serving a distinct purpose in the research protocol:
 
 ```
-NavCity_Toolkit/
+navcity/
 ├── Familiarization Trial/    # Independent Unity project for practice/training
 │   ├── Assets/                # Unity assets, scripts, scenes
 │   ├── Packages/              # Unity package dependencies
 │   ├── ProjectSettings/       # Unity project configuration
 │   └── ...                    # Other Unity project files
 │
-├── NavCity/                   # Independent Unity project for main experimental task
+├── NPRL_SpatialNavTask_VR/    # Independent Unity project for main experimental task
 │   ├── Assets/                # Unity assets, scripts, scenes
 │   ├── Packages/              # Unity package dependencies
 │   ├── ProjectSettings/       # Unity project configuration
@@ -171,7 +171,7 @@ Comprehensive documentation is currently in development. For questions about spe
 
 1. The published papers (see [Publications](#publications) section)
 2. Code comments within the Unity scripts
-3. Contact the lab directly (see [Contact](#contact) section)
+3. Contact the lab directly (see [Contact](#support-and-contact) section)
 
 We welcome contributions to improve documentation!
 
@@ -230,5 +230,5 @@ We thank the members of the Neural Plasticity Research Lab who contributed to th
 ---
 
 **Last Updated**: December 2024  
-**Repository**: https://github.com/npresearchlab/NavCity_Toolkit  
-**Lab**: [npresearchlab.com](npresearchlab.com)
+**Repository**: https://github.com/npresearchlab/navcity  
+**Lab**: [npresearchlab.com](https://npresearchlab.com)

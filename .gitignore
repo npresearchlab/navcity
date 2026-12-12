@@ -154,3 +154,8 @@ Temporary Items
 _archive
 **/_archive
 /Library/
+
+# R workspace/history files, Office lock files, macOS files
+*.RData
+.Rhistory
+~$*

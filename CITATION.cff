@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper below."
+title: "NavCity Toolkit"
+type: software
+authors:
+  - family-names: Bassil
+    given-names: Yasmine
+    orcid: "https://orcid.org/0000-0003-4552-0774"
+  - family-names: Kanukolanu
+    given-names: Anisha
+  - family-names: Pelton
+    given-names: Ashley
+repository-code: "https://github.com/npresearchlab/navcity"
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "Formation of allocentric representations after exposure to a novel, naturalistic, city-like, virtual reality environment"
+  authors:
+    - family-names: Bassil
+      given-names: Yasmine
+      orcid: "https://orcid.org/0000-0003-4552-0774"
+    - family-names: Kanukolanu
+      given-names: Anisha
+    - family-names: Funderburg
+      given-names: Emma
+    - family-names: Brown
+      given-names: Thackery
+    - family-names: Borich
+      given-names: Michael R.
+      orcid: "https://orcid.org/0000-0001-9897-9867"
+  journal: "Neuropsychologia"
+  volume: 220
+  year: 2026
+  doi: 10.1016/j.neuropsychologia.2025.109290
