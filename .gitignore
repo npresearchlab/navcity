@@ -159,3 +159,6 @@ _archive
 *.RData
 .Rhistory
 ~$*
+
+# Recordings saved by the tasks (participant data): never commit
+/*/Assets/CSV/*
