@@ -10,9 +10,10 @@ The **NavCity Toolkit** provides researchers with tools to study spatial navigat
 
 - **Familiarization Trial**: A practice/training task to familiarize participants with VR navigation controls
 - **NavCity**: A naturalistic, city-like wayfinding task in virtual reality (main experimental task)
-- **NARA (NavCity Allocentric Representation Assessment)**: A pen-and-paper assessment of allocentric representations formed during NavCity exposure
 
 This repository contains **two separate Unity projects** (Familiarization Trial and NavCity) along with all source code, assets, and materials needed to implement these tasks in your research.
+
+After NavCity, participants complete the **NARA (NavCity Allocentric Representation Assessment)**, a pen-and-paper assessment of the allocentric representations they formed in NavCity. The NARA task sheet and scoring guide are in their own repository: **[npresearchlab/nara](https://github.com/npresearchlab/nara)**.
 
 ### Important Note
 
@@ -48,19 +49,19 @@ If you use the NavCity Toolkit in your research, please cite the primary paper:
 - **Two Separate Unity Projects**: Familiarization Trial and NavCity task can be deployed independently
 - **Familiarization Trial**: Allowing participants to practice movement in a sample virtual reality immersive environment with similar mechanisms to the NavCity task
 - ***NavCity***, as a **Wayfinding Task in a Naturalistic City-Like Environment**: Explore a city-like virtual environment designed for ecological validity, navigating between landmarks in an immersive VR setting
-- ***NARA***, as an **Allocentric Assessment**: Post-NavCity navigation, evaluate formation of spatial representations with the NARA
 - **Open Source**: Full access to Unity project files, scripts, and assets
 - **Research-Validated**: Used in published peer-reviewed studies on spatial navigation, creating a baseline understanding of performance in healthy younger and older adults 
 
 ## Typical Research Protocol
 
-The toolkit is designed to be used in the following sequence:
+The tasks in this repository are designed to be used in the following sequence:
 
 1. **Familiarization Trial** (first): Participants practice VR navigation controls in a separate, simpler environment
 2. **NavCity Task** (second): Participants complete the main experimental navigation task
-3. **NARA Assessment** (third): Participants complete the pen-and-paper allocentric representation assessment
 
 Each Unity project operates independently and should be opened separately in Unity Hub.
+
+Afterwards, the **NARA** is administered: participants complete the pen-and-paper allocentric representation assessment. The task sheet, administration instructions and scoring guide are in the [NARA repository](https://github.com/npresearchlab/nara).
 
 ## System Requirements
 
@@ -229,6 +230,6 @@ We thank the members of the Neural Plasticity Research Lab who contributed to th
 
 ---
 
-**Last Updated**: December 2024  
+**Last Updated**: December 2026  
 **Repository**: https://github.com/npresearchlab/navcity  
 **Lab**: [npresearchlab.com](https://npresearchlab.com)
