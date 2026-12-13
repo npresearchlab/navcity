@@ -163,3 +163,13 @@ _archive
 # Recordings saved by the tasks (participant data): never commit
 /*/Assets/CSV/*
 !/*/Assets/CSV/.gitkeep
+
+# ==================================
+# Third-party Unity Asset Store packs
+# ==================================
+# Their licence does not allow redistribution. Each user imports them
+# (see "Installation" in README.md), so never commit them.
+**/Assets/POLYGON city pack/
+**/Assets/POLYGON city pack.meta
+**/Assets/SimplePoly - Town Pack/
+**/Assets/SimplePoly - Town Pack.meta

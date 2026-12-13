@@ -93,6 +93,17 @@ Afterwards, the **NARA** is administered: participants complete the pen-and-pape
 
 ### Installation
 
+> [!WARNING]
+> **You must download 2 free asset packs before you open the scenes.**
+> The city's buildings come from two free Unity Asset Store packs. Their licence doesn't allow us to share them in this repository, so you need to add them to your own copy:
+>
+> | Pack | Needed by | Get it here (free) |
+> |---|---|---|
+> | Polygon City Pack – Environment and Interior [Free] | Both projects | [Unity Asset Store](https://assetstore.unity.com/packages/3d/polygon-city-pack-environment-and-interior-free-101685) |
+> | SimplePoly – Town Pack | `NPRL_SpatialNavTask_VR` only | [Unity Asset Store](https://assetstore.unity.com/packages/3d/environments/simplepoly-town-pack-62400) |
+>
+> Import them (step 3 below) **before opening any scene**. Opening a scene without them shows missing (pink or empty) objects, and **saving it then will permanently lose the buildings**. If the packs are missing, a pop-up will warn you when the project opens.
+
 1. **Clone the repository**
    ```bash
    git clone https://github.com/npresearchlab/navcity.git
@@ -113,7 +124,14 @@ Afterwards, the **NARA** is administered: participants complete the pen-and-pape
      - Click "Add" and select the `navcity/NPRL_SpatialNavTask_VR/` folder
      - Open with the appropriate Unity version
 
-3. **Set up VR**
+3. **Import the asset packs (before opening any scene)**
+   - On each pack's Asset Store page (links in the box above), click **Add to My Assets** (free, needs a Unity account)
+   - In Unity, open **Window > Package Manager**, choose **Packages: My Assets**, select the pack, then click **Download** and **Import**
+   - Import everything, and keep the default folder (`Assets/POLYGON city pack` or `Assets/SimplePoly - Town Pack`)
+   - Do this in each project that needs the pack (see the table above)
+   - Then open the scene. The buildings will reconnect automatically, because the scenes find them by the packs' own IDs, so nothing needs to be re-placed
+
+4. **Set up VR**
    - Configure your VR headset and runtime
    - Import required VR SDK packages if not already included
    - Test the scene in the Unity Editor
@@ -123,13 +141,13 @@ Afterwards, the **NARA** is administered: participants complete the pen-and-pape
 *Detailed instructions are in development. For now:*
 
 **For Familiarization Trial:**
-1. Open the `Familiarization Trial` Unity project (see Installation above)
+1. Open the `Familiarization Trial` Unity project and import the asset pack (see Installation above)
 2. Locate and open the main scene file
 3. Connect your VR headset
 4. Press Play in the Unity Editor to run
 
 **For NavCity (Main Task):**
-1. Open the `NPRL_SpatialNavTask_VR` Unity project (see Installation above)
+1. Open the `NPRL_SpatialNavTask_VR` Unity project and import both asset packs (see Installation above)
 2. Navigate to the main scene file in the Project window
 3. Review the scene hierarchy and key GameObjects
 4. Connect your VR headset
@@ -221,6 +239,8 @@ Under the following terms:
 - **Attribution**: You must give appropriate credit, provide a link to the license, and indicate if changes were made
 
 See the `license.txt` file for full license text.
+
+**Third-party assets:** The CC BY 4.0 license covers the lab's own work in this repository. It does not cover the Unity Asset Store packs the tasks use (see Installation), which are not included here and are licensed to each user by their publishers under the [Unity Asset Store EULA](https://unity.com/legal/as-terms).
 
 ## Acknowledgments
 
