@@ -1,12 +1,12 @@
-# NavCity Toolkit
+# NavCity
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-A toolkit of open-source spatial navigation tasks for virtual reality research, developed at the **Neural Plasticity Research Lab**.
+Open-source virtual reality spatial navigation tasks, developed at the **Neural Plasticity Research Lab**.
 
 ## Overview
 
-The **NavCity Toolkit** provides researchers with tools to study spatial navigation and allocentric representation formation in immersive virtual environments. The toolkit includes:
+**NavCity** gives researchers tasks to study spatial navigation and allocentric representation formation in immersive virtual environments. It includes:
 
 - **Familiarization Trial**: A practice/training task to familiarize participants with VR navigation controls
 - **NavCity**: A naturalistic, city-like wayfinding task in virtual reality (main experimental task)
@@ -17,19 +17,19 @@ After NavCity, participants complete the **NARA (NavCity Allocentric Representat
 
 ### Important Note
 
-This toolkit was developed for our lab's specific research needs and may require adaptation for other use cases. The code is provided as-is to support reproducibility and to enable the research community to build upon and improve these tools. **We recommend familiarity with Unity and VR development** if you plan to modify or extend the toolkit.
+NavCity was developed for our lab's specific research needs and may require adaptation for other use cases. The code is provided as-is to support reproducibility and to enable the research community to build upon and improve these tools. **We recommend familiarity with Unity and VR development** if you plan to modify or extend the tasks.
 
 ## Publications
 
-This toolkit has been validated and utilized in the following peer-reviewed publications:
+NavCity has been validated and used in the following peer-reviewed publications:
 
 1. **Bassil, Y., Kanukolanu, A., Funderburg, E., Brown, T., & Borich, M. R.** (2026). Formation of allocentric representations after exposure to a novel, naturalistic, city-like, virtual reality environment. *Neuropsychologia*, *220*, 109290. https://doi.org/10.1016/j.neuropsychologia.2025.109290
 
 2. **Bassil, Y., Kanukolanu, A., Funderburg, E., Cui, E. Z., Brown, T. I., & Borich, M. R.** (2026). Distinct aging-related profiles of allocentric knowledge recall following navigation in an immersive, naturalistic, city-like environment. *Frontiers in Aging Neuroscience*, *18*, 1746016. https://doi.org/10.3389/fnagi.2026.1746016
 
-### Citing This Toolkit
+### Citing NavCity
 
-If you use the NavCity Toolkit in your research, please cite the primary paper:
+If you use NavCity in your research, please cite the primary paper:
 
 ```bibtex
 @article{bassil2026formation,
@@ -81,7 +81,7 @@ Afterwards, the **NARA** is administered: participants complete the pen-and-pape
 - **Graphics**: [TBD]
 - **Storage**: [TBD]
 
-> ⚠️ **Help Wanted**: We are working to document comprehensive system requirements. If you successfully run this toolkit, please share your specifications via email (see Contact section below).
+> ⚠️ **Help Wanted**: We are working to document comprehensive system requirements. If you successfully run NavCity, please share your specifications via email (see Contact section below).
 
 ## Getting Started
 
@@ -178,12 +178,12 @@ We welcome contributions to improve documentation!
 
 ## Known Limitations
 
-- This toolkit was developed for specific research protocols and may require customization for other studies
+- NavCity was developed for specific research protocols and may require customization for other studies
 - Not currently optimized for plug-and-play deployment
 - System requirements not fully documented
 - Limited setup documentation (we're working on this!)
 
-We encourage the community to fork, modify, and improve this toolkit for their needs.
+We encourage the community to fork, modify, and improve these tasks for their needs.
 
 ## Contributing
 
@@ -211,7 +211,7 @@ Please include:
 
 ## License
 
-This toolkit is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+NavCity is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
 
 You are free to:
 - **Share**: Copy and redistribute the material in any medium or format
